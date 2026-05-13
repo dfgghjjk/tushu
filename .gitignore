@@ -1,0 +1,50 @@
+# Local environments and caches
+.venv/
+.npm-cache/
+.pip-cache/
+.tmp/
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend builds
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+frontend/src/**/*.vue.js
+frontend/src/main.js
+frontend/src/api/client.js
+frontend/src/router/index.js
+frontend/src/stores/auth.js
+
+# Runtime data and logs
+backend/attendance.db
+docs/*.log
+docs/*.err.log
+docs/lena.jpg
+*.log
+
+# Local configuration
+.env
+*.env
+backend/.env
+ai-service/.env
+frontend/.env*
+
+# Generated documents, temporary drafts, and share packages
+output/
+tmp/
+xiugai/
+*.doc
+*.docx
+*.pdf
+*.zip
+
+# Duplicate top-level model copy; ai-service/models is the bundled model source.
+/models/
